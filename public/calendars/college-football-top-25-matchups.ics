@@ -1,22 +1,58 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//hathaway.cc//college-football-calendar//EN
-URL:https://hathaway.cc/calendars/college-football-top-25-matchups?v=17955
- 63962
+URL:https://hathaway.cc/calendars/college-football-top-25-matchups?v=17962
+ 15975
 NAME:College Football Top 25 Matchups
 X-WR-CALNAME:College Football Top 25 Matchups
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:espn-college-football-401856761
+UID:espn-college-football-401869533
 SEQUENCE:0
-DTSTAMP:20261124T234602Z
-DTSTART:20261128T170000Z
-DTEND:20261128T203000Z
-SUMMARY:🏈 #23 Louisville Cardinals at #16 Kentucky Wildcats
-LOCATION:Watch on ESPN2
+DTSTAMP:20261202T125255Z
+DTSTART:20261205T010000Z
+DTEND:20261205T043000Z
+SUMMARY:🏈 #9 Texas Tech Red Raiders at #2 Utah Utes
+LOCATION:Watch on ABC
 DESCRIPTION:
-URL;VALUE=URI:https://www.espn.com/college-football/game/_/gameId/40185676
- 1
+URL;VALUE=URI:https://www.espn.com/college-football/game/_/gameId/40186953
+ 3
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-college-football-401858318
+SEQUENCE:0
+DTSTAMP:20261202T125255Z
+DTSTART:20261205T170000Z
+DTEND:20261205T203000Z
+SUMMARY:🏈 #7 Wake Forest Demon Deacons at #6 Miami Hurricanes
+LOCATION:Watch on ABC
+DESCRIPTION:
+URL;VALUE=URI:https://www.espn.com/college-football/game/_/gameId/40185831
+ 8
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-college-football-401869545
+SEQUENCE:0
+DTSTAMP:20261202T125255Z
+DTSTART:20261205T210000Z
+DTEND:20261206T003000Z
+SUMMARY:🏈 #3 Texas Longhorns at #1 Georgia Bulldogs
+LOCATION:Watch on ABC
+DESCRIPTION:
+URL;VALUE=URI:https://www.espn.com/college-football/game/_/gameId/40186954
+ 5
+END:VEVENT
+BEGIN:VEVENT
+UID:espn-college-football-401869534
+SEQUENCE:0
+DTSTAMP:20261202T125255Z
+DTSTART:20261206T010000Z
+DTEND:20261206T043000Z
+SUMMARY:🏈 #14 UCLA Bruins at #11 Indiana Hoosiers
+LOCATION:Watch on Fox
+DESCRIPTION:
+URL;VALUE=URI:https://www.espn.com/college-football/game/_/gameId/40186953
+ 4
 END:VEVENT
 END:VCALENDAR
