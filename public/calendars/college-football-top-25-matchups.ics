@@ -1,58 +1,10 @@
 BEGIN:VCALENDAR
 VERSION:2.0
 PRODID:-//hathaway.cc//college-football-calendar//EN
-URL:https://hathaway.cc/calendars/college-football-top-25-matchups?v=17974
- 05451
+URL:https://hathaway.cc/calendars/college-football-top-25-matchups?v=17979
+ 72084
 NAME:College Football Top 25 Matchups
 X-WR-CALNAME:College Football Top 25 Matchups
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
-BEGIN:VEVENT
-UID:espn-college-football-401874295
-SEQUENCE:0
-DTSTAMP:20261216T071731Z
-DTSTART:20261219T010000Z
-DTEND:20261219T043000Z
-SUMMARY:🏈 #9 Indiana Hoosiers at #8 BYU Cougars
-LOCATION:Watch on ESPN
-DESCRIPTION:
-URL;VALUE=URI:https://www.espn.com/college-football/game/_/gameId/40187429
- 5
-END:VEVENT
-BEGIN:VEVENT
-UID:espn-college-football-401874296
-SEQUENCE:0
-DTSTAMP:20261216T071731Z
-DTSTART:20261219T170000Z
-DTEND:20261219T203000Z
-SUMMARY:🏈 #11 Iowa Hawkeyes at #6 Tennessee Volunteers
-LOCATION:Watch on ABC
-DESCRIPTION:
-URL;VALUE=URI:https://www.espn.com/college-football/game/_/gameId/40187429
- 6
-END:VEVENT
-BEGIN:VEVENT
-UID:espn-college-football-401874297
-SEQUENCE:0
-DTSTAMP:20261216T071731Z
-DTSTART:20261219T203000Z
-DTEND:20261220T000000Z
-SUMMARY:🏈 #12 Boise State Broncos at #5 Texas Longhorns
-LOCATION:Watch on TNT
-DESCRIPTION:
-URL;VALUE=URI:https://www.espn.com/college-football/game/_/gameId/40187429
- 7
-END:VEVENT
-BEGIN:VEVENT
-UID:espn-college-football-401874298
-SEQUENCE:0
-DTSTAMP:20261216T071731Z
-DTSTART:20261220T003000Z
-DTEND:20261220T040000Z
-SUMMARY:🏈 #10 Texas Tech Red Raiders at #7 Miami Hurricanes
-LOCATION:Watch on TNT
-DESCRIPTION:
-URL;VALUE=URI:https://www.espn.com/college-football/game/_/gameId/40187429
- 8
-END:VEVENT
 END:VCALENDAR
